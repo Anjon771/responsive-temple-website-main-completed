@@ -1,47 +1,40 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
-
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
-
-      <!--=============== SAKURA CSS ===============-->
-      <link rel="stylesheet" href="">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive temple website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home">
-
-         </section>
-      </main>
-
-      <!-- Sakura petals -->
-      
-      
-      <!--=============== GSAP ===============-->
-      <script src=""></script>
-
-      <!--=============== SAKURA JS ===============-->
-      <script src=""></script>
-      
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temple | An evening walk</title>
+<meta name="claude:search" content="A travel page for a mountain temple where the sun sets over a layered landscape as you scroll, with a wish lantern to release.">
+<meta name="description" content="A travel page for a mountain temple where the sun sets over a layered landscape as you scroll, with a wish lantern to release.">
+<link rel="icon" href="img/icon.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main"><img src="img/icon.webp" alt="" width="38">Temple</a>
+  <nav aria-label="Main"><a href="#floors">Five floors</a><a href="#visit">Your visit</a><a href="#wish">Lantern</a></nav>
+  <a class="btn" href="#visit">Plan your visit</a>
+</div></header>
+<main id="main">
+<section class="hero" id="sky" data-pin><div class="stage"><div class="stars" aria-hidden="true"></div><i class="sun" aria-hidden="true"></i>
+  <div class="ly y1" aria-hidden="true"></div><div class="ly y2" aria-hidden="true"></div><div class="ly y3" aria-hidden="true"></div><div class="ly y4" aria-hidden="true"></div><div class="ly y5" aria-hidden="true"></div><div class="ly y6" aria-hidden="true"></div>
+  <div class="dusk" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
+  <div class="rises" aria-hidden="true"><img src="img/lantern-1.svg" alt="" style="left:6%;width:74px;--from:0.52;--sp:58"><img src="img/lantern-2.svg" alt="" style="left:17%;width:34px;--from:0.6;--sp:118"><img src="img/lantern-1.svg" alt="" style="left:33%;width:58px;--from:0.68;--sp:75"><img src="img/lantern-2.svg" alt="" style="left:43%;width:30px;--from:0.56;--sp:112"><img src="img/lantern-1.svg" alt="" style="left:55%;width:46px;--from:0.6;--sp:92"><img src="img/lantern-2.svg" alt="" style="left:86%;width:64px;--from:0.58;--sp:52"><img src="img/lantern-1.svg" alt="" style="left:95%;width:32px;--from:0.5;--sp:98"></div>
+  <div class="wrap"><div class="say"><h1><span><i>Stay until</i></span> <span><i>it gets dark</i></span></h1><p>A quiet temple in the hills. Come for the trees, stay for the lanterns.</p><a class="btn" href="#visit">Plan your visit</a></div><div class="cap"><p class="hr" id="hr"></p><p id="cap"></p></div></div>
+</div></section>
+<section class="floors" id="floors"><div class="wrap two"><div class="pag" id="pag" role="group" aria-label="Floors of the pagoda"><button type="button" data-i="0" style="--w:58%" aria-pressed="false"><span>Sky</span></button><button type="button" data-i="1" style="--w:68%" aria-pressed="false"><span>Wind</span></button><button type="button" data-i="2" style="--w:78%" aria-pressed="false"><span>Fire</span></button><button type="button" data-i="3" style="--w:88%" aria-pressed="false"><span>Water</span></button><button type="button" data-i="4" style="--w:98%" aria-pressed="false"><span>Earth</span></button></div>
+  <div><h2>One roof for each part of the world</h2><p>In Japan, the five storeys of a pagoda are often read as the five elements. Tap a floor.</p><p id="fl" class="fl" aria-live="polite"></p></div></div></section>
+<section class="visit" id="visit"><div class="wrap"><h2>Good manners</h2><dl><div><dt>At the gate</dt><dd>Stop and make a small bow. Then walk in on one side, not down the middle.</dd></div><div><dt>At the hall</dt><dd>Shoes off if you see a shelf for them. Wear socks without holes.</dd></div><div><dt>At the bell</dt><dd>Ring it only if there's a sign that says you may, and only once.</dd></div><div><dt>With a camera</dt><dd>Gardens are fine. Inside the hall, ask first.</dd></div></dl></div></section>
+<section class="wish" id="wish"><div class="wrap two"><div><h2>Send up a lantern</h2><form id="wf"><label for="wt">Write a wish</label><input id="wt" maxlength="40" autocomplete="off" placeholder="Good weather on Friday"><button class="btn">Let it go</button></form><p id="ws" role="status">Up to 40 letters. Nobody else sees it.</p></div>
+  <div class="up" id="up" aria-hidden="true"></div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div><h2>Walk home slowly</h2></div>
+  <p>This is a demo website. Nothing you enter is sent anywhere.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
